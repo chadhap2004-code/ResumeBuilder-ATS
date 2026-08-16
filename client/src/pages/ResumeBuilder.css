@@ -1,0 +1,83 @@
+.builder-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 32px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.builder-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.builder-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 24px 0 12px 0;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #2563eb;
+  color: #1a1a1a;
+}
+
+.builder-entry {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding: 14px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.builder-container input,
+.builder-container textarea {
+  flex: 1;
+  min-width: 140px;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+}
+
+.builder-container input:focus,
+.builder-container textarea:focus {
+  border-color: #2563eb;
+}
+
+.builder-container textarea {
+  width: 100%;
+  min-height: 60px;
+  resize: vertical;
+}
+
+.builder-container > input {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.submit-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 24px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #1d4ed8;
+}

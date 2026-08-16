@@ -1,0 +1,94 @@
+.resume-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    color: #1a1a1a;
+    font-family: 'Calibri', 'Arial', sans-serif;
+    line-height: 1.5;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.resume-header {
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 15px;
+}
+
+.resume-name {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+    letter-spacing: 0.5px;
+    color: #1a1a1a;    
+
+}
+
+.resume-contact {
+    font-size: 13px;
+    color: #444;
+    margin: 4px 0;
+}
+
+.resume-section {
+    margin-top: 20px;
+}
+
+.resume-section-title {
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #999;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.resume-entry {
+    margin-bottom: 12px;
+}
+
+.resume-entry-title {
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+}
+
+.resume-entry-subtitle {
+    font-size: 13px;
+    color: #555;
+    font-style: italic;
+    margin: 2px 0;
+}
+
+.resume-entry-description {
+    font-size: 13px;
+    color: #333;
+    margin-top: 4px;
+}
+
+.skills-list {
+    font-size: 13px;
+    color: #333;
+}
+
+.download-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 24px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: 'Calibri', 'Arial', sans-serif;
+}
+
+.download-btn:hover {
+    background: #1d4ed8;
+}
